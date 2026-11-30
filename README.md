@@ -8,16 +8,18 @@ Welcome! This repo is where we share assignments and where you submit your work 
 2. Inside the matching `submissions/<lecture>/` folder, click **Add file → Create new file**.
 3. Name your file `firstname-lastname.py` (e.g. `nina-doe.py`).
 4. Paste your code into the new file.
-5. Scroll down, write a short commit message (e.g. "Lecture 2 homework"), then click **Commit changes → Propose changes**.
-6. GitHub will offer to fork the repo for you — click **Fork this repository and propose changes**, then **Create pull request**.
-7. Done! Your teacher will review your code and leave comments directly on your pull request.
+5. Scroll down and click the green **Commit changes** button.
+
+That's it — you now have write access to this repo, so your file saves directly. Your teacher will review it and may leave comments.
 
 ## Lectures
 
-| Lecture | Topic | Assignment |
-| --- | --- | --- |
-| 1 | Meet & greet | — |
-| 2 | print(), variables, input() | [Character Card Generator v2](assignments/lecture-02-character-card/README.md) |
+| Lecture | Topic | Slides | Assignment |
+| --- | --- | --- | --- |
+| 1 | Meet & greet | — | — |
+| 2 | print(), variables, input() | [slides](slides/lecture-2-slides.pdf) | [Character Card Generator v2](assignments/lecture-02-character-card/README.md) |
+
+Week 1 planning slides (superseded by Lecture 2, kept for reference): [slides](slides/week-1-slides.pdf)
 
 ## Getting help
 
