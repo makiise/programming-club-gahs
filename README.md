@@ -18,6 +18,7 @@ That's it — you now have write access to this repo, so your file saves directl
 | --- | --- | --- | --- |
 | 1 | Meet & greet | — | — |
 | 2 | print(), variables, input() | [slides](slides/lecture-2-slides.pdf) | [Character Card Generator v2](assignments/lecture-02-character-card/README.md) |
+| 4 | Making decisions: if, elif, else | [slides](slides/lecture-4-slides.pdf) | [Theme Park Ticket Machine](assignments/lecture-04-theme-park/homework.pdf) |
 
 Week 1 planning slides (superseded by Lecture 2, kept for reference): [slides](slides/week-1-slides.pdf)
 
